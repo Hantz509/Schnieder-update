@@ -1,0 +1,1 @@
+In this part I modified stage_management.py in order to have to camera to so visualize different panel. I also modified the window.tsx in order to visualize different angle. I also modified the .css files in order to change the color and App.tsx in order to change the logo and the text at the top of the text
